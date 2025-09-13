@@ -1,0 +1,28 @@
+{
+  "schedules": {
+    "class_schedule": "Classes are typically held from 8:00 AM to 5:00 PM, Monday to Friday. Check the student portal for your specific schedule.",
+    "exam_schedule": "Exams are scheduled during the last two weeks of each semester. Refer to the academic calendar for exact dates.",
+    "office_hours": "Faculty office hours vary; check individual professor's profiles or department websites."
+  },
+  "facilities": {
+    "gym": "The campus gym is open from 6:00 AM to 10:00 PM daily. Membership is included in tuition.",
+    "library": "The main library is open 24/7 during the semester. It offers study spaces, computers, and research assistance.",
+    "parking": "Parking permits are required. Visitor parking is available in Lot A. Contact parking services for more info."
+  },
+  "dining": {
+    "cafeteria": "The main cafeteria serves breakfast (7-9 AM), lunch (11 AM-2 PM), and dinner (5-8 PM). Various dietary options available.",
+    "food_court": "Located in the student center, open from 10 AM to 9 PM. Multiple vendors offer diverse cuisines.",
+    "vending_machines": "Available throughout campus buildings, stocked with snacks and beverages."
+  },
+  "library_services": {
+    "borrowing": "Students can borrow up to 10 books for 2 weeks. Renew online or at the desk.",
+    "research_help": "Librarians provide research assistance. Schedule appointments or visit during help desk hours.",
+    "online_resources": "Access databases, e-journals, and e-books through the library website with your student ID."
+  },
+  "administrative_procedures": {
+    "registration": "Course registration opens two weeks before the semester. Use the student portal to enroll.",
+    "transcripts": "Request official transcripts through the registrar's office. Processing takes 3-5 business days.",
+    "financial_aid": "Apply for financial aid via FAFSA. Deadlines are typically in February for fall semester.",
+    "graduation": "Apply for graduation in your final semester. Attend commencement ceremonies in May."
+  }
+}
